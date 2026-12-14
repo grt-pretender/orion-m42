@@ -1,7 +1,8 @@
 # orion-m42
 - My study: Compiler for a subset of C written in C++
-- Based on Nora Sandler - Writing a C Compiler 
-
+- Based on Nora Sandler - Writing a C Compiler
+- You can find tests [here](https://github.com/nlsandler/writing-a-c-compiler-tests/)
+  
 # Work in progress
 
 - [x] Chapter 1: A Minimal Compiler
