@@ -2,6 +2,10 @@
 - My study: Compiler for a subset of C written in C++
 - Based on Nora Sandler - Writing a C Compiler
 - You can find tests [here](https://github.com/nlsandler/writing-a-c-compiler-tests/)
+
+# Name inspire by constellation Orion
+<img src="https://github.com/grt-pretender/orion-m42/blob/main/orion.jpg" alt="Alt Text" width="400" height="300">
+
   
 # Work in progress
 
